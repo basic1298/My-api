@@ -6,7 +6,7 @@ const app = new Hono();
 const facilitator = "https://x402.org/facilitator";
 
 // 1. REPLACE with your own payout wallet (the one you will prove by signature)
-const payTo = "0xYOUR_PAYOUT_WALLET_ADDRESS";
+const payTo = "0x00C5622be2Cfdf6F4A6979b4b83b81e849Ddd768";
 
 // 2. Your public HTTPS URL. Set PUBLIC_URL on your host, or edit the fallback.
 const baseUrl = process.env.PUBLIC_URL || "http://localhost:4242";
