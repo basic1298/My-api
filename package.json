@@ -1,0 +1,16 @@
+{
+  "name": "random-quote-api",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "hono": "^4.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
